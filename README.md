@@ -2,6 +2,8 @@
 
 I’m a Computer Science and Engineering graduate from Leading University, Bangladesh. My interests include software engineering, web applications, and Android development.
 
+[LinkedIn](https://www.linkedin.com/in/tonmoy-chanda/)
+
 ## Selected projects
 
 - [Munchies Voting](https://github.com/tonmoyAFC/Munchies_Voting) — Independently built a full-stack employee voting app with React, Express, and MongoDB. It supports voting invitations, results reports, and winner announcements.
