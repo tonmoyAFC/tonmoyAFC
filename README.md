@@ -10,4 +10,4 @@ I’m a Computer Science and Engineering graduate from Leading University, Bangl
 - [ClubMate](https://github.com/redwan-edu/ClubMate) — Designed every screen for this Kotlin and Jetpack Compose team project, including messaging, group administration, private channels, and the club notice board.
 - [StriverHive](https://github.com/tonmoyAFC/StriverHive) — JavaScript project with an Express API for user accounts and tasks, backed by MongoDB.
 - [JerseyHub 2.0](https://github.com/tonmoyAFC/JerseyHub_2.0) — Android app built with Kotlin, Jetpack Compose, and Firebase.
-- [Matchday BD](https://github.com/tonmoyAFC/MatchDay-BD) — Premier League fixture and broadcaster finder for Bangladesh, with local kickoff times and club filters. [Public demo](https://matchday-bd.thankfulglade8.chatgpt.site)
+- [Matchday BD](https://github.com/tonmoyAFC/MatchDay-BD) — Premier League fixture and broadcaster finder for Bangladesh, with local kickoff times and club filters.
